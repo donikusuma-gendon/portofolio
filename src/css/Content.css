@@ -1,0 +1,272 @@
+.div-content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  margin-top: 50px;
+}
+
+/* HEADER */
+h1 {
+  color: white;
+  animation: headerContent 3s ease;
+  margin-bottom: 0px;
+}
+
+/* IMAGE */
+.foto-content {
+  background-color: white;
+  width: 200px;
+  height: 200px;
+  border-radius: 20px;
+  object-fit: contain;
+  flex-shrink: 0;
+  animation: imgContent 3s ease;
+}
+
+/* TEXT */
+.div-content p {
+  color: white;
+  max-width: 100%;
+  line-height: 2;
+  font-size: 18px;
+  animation: textContent 3s ease;
+}
+
+.text-content {
+  display: flex;
+  flex-direction: column;
+}
+
+.text-content li {
+  margin-left: 20px;
+  color: white;
+  line-height: 2;
+  animation: textContent 3s ease;
+}
+
+/* BUTTON CONTAINER */
+.button-content {
+  margin: 200px;
+  margin-top: 100px;
+}
+
+/* MENU BUTTON */
+.menu-btn {
+  margin: 10px;
+  width: 120px;
+  height: 45px;
+  font-weight: bold;
+
+  color: white;
+  border-radius: 20px;
+  border: 1px solid #070319;
+
+    background: linear-gradient(135deg, #6c63ff, #4f46e5);
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+.menu-btn:hover {
+  transform: scale(1.1);
+}
+
+/* ACTIVE MENU BUTTON */
+.active-btn {
+  background: linear-gradient(135deg, #6c63ff, #4f46e5);
+  color: white;
+  border: none;
+}
+
+/* PROJECT BUTTON */
+.cek-button {
+  margin-top: 20px;
+}
+
+.cek-button button{
+  width: 150px;
+  height: 45px;
+   margin: 3px;
+ 
+
+  border: none;
+  border-radius: 12px;
+
+  background: linear-gradient(135deg, #6c63ff, #4f46e5);
+  color: white;
+  font-weight: bold;
+
+  cursor: pointer;
+  transition: 0.3s;
+
+  animation: cekAktivitas 4s ease;
+}
+
+.cek-aktivitas-btn:hover {
+  transform: scale(1.05);
+}
+
+/* ANIMATION */
+@keyframes imgContent {
+  from {
+    transform: translateX(-50px);
+    opacity: 0;
+  }
+
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@keyframes textContent {
+  from {
+    transform: translateX(50px);
+    opacity: 0;
+  }
+
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@keyframes headerContent {
+  from {
+    transform: translateX(50px);
+    opacity: 0;
+  }
+
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@keyframes cekAktivitas {
+  from {
+    transform: translateX(50px);
+    opacity: 0;
+  }
+
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+/* =========================
+   TABLET
+========================= */
+@media (max-width: 992px) {
+
+  .div-content {
+    gap: 30px;
+    padding: 0 20px;
+  }
+
+  .foto-content {
+    width: 250px;
+    height: 250px;
+  }
+
+  .button-content {
+    margin: 60px 20px;
+    text-align: center;
+  }
+
+}
+
+/* =========================
+   MOBILE
+========================= */
+@media (max-width: 768px) {
+
+  .div-content {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 25px;
+    margin-top: 20px;
+    padding: 0 15px;
+  }
+
+  .foto-content {
+    width: 280px !important;
+    height: 280px !important;
+    max-width: 90vw;
+  }
+
+  .text-content {
+    align-items: center;
+    width: 100%;
+  }
+
+  .text-content li {
+    text-align: left;
+  }
+
+  .div-content p {
+    font-size: 16px;
+    line-height: 1.8;
+  }
+
+  .button-content {
+    margin: 30px 10px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+  }
+
+  .menu-btn {
+    width: 120px;
+    margin: 0;
+  }
+
+  .cek-button {
+    width: 100%;
+    margin-top: 15px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .cek-button button {
+    width: 140px;
+    margin: 0;
+  }
+
+}
+
+/* =========================
+   HP KECIL
+========================= */
+@media (max-width: 480px) {
+
+  h1 {
+    font-size: 24px;
+  }
+
+  .foto-content {
+    width: 250px !important;
+    height: 250px !important;
+    max-width: 90vw;
+  }
+
+  .div-content p,
+  .text-content li {
+    font-size: 14px;
+  }
+
+  .menu-btn {
+    width: 110px;
+  }
+
+  .cek-button button {
+    width: 130px;
+  }
+
+}

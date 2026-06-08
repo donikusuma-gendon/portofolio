@@ -1,0 +1,83 @@
+.footer-div {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 30px 50px;
+  color: white;
+  gap: 30px;
+}
+
+.footer-left,
+.footer-center,
+.footer-right {
+  flex: 1;
+}
+
+.footer-center {
+  text-align: center;
+}
+
+.footer-right {
+  text-align: right;
+}
+
+.icon-sosmed {
+  margin: 0 10px;
+  font-size: 25px;
+}
+
+.icon-sosmed i {
+  color: white;
+  transition: 0.3s;
+}
+
+.icon-sosmed i:hover {
+  transform: scale(1.1);
+}
+
+.footer-right p {
+  margin: 8px 0;
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+  .footer-div {
+    padding: 25px;
+    gap: 20px;
+  }
+
+  .icon-sosmed {
+    font-size: 22px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .footer-div {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+    gap: 25px;
+  }
+
+  .footer-left,
+  .footer-center,
+  .footer-right {
+    width: 100%;
+  }
+
+  .footer-center,
+  .footer-right {
+    text-align: center;
+  }
+
+  .icon-sosmed {
+    font-size: 22px;
+    margin: 0 8px;
+  }
+
+  .footer-right p {
+    font-size: 14px;
+  }
+}
