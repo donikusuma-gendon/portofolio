@@ -1,0 +1,139 @@
+.img-introduce {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 50px;
+  animation: masukKanan 3s ease;
+  margin: 30px;
+  margin-top: 100px;
+}
+
+.sapa {
+  color: white;
+  background: none;
+  -webkit-text-fill-color: white;
+}
+
+.img-introduce img {
+  width: 350px;
+  height: 500px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.img-introduce p {
+  animation: masukKiri 3s ease;
+  color: white;
+  font-size: 20px;
+  max-width: 500px;
+  text-align: justify;
+  line-height: 1.8;
+}
+
+.img-introduce h1 {
+  animation: masukIntroduce 5s ease;
+  background: linear-gradient(135deg, #1c0580, #6d5ac0, #ffffff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Animasi */
+
+@keyframes masukKanan {
+  from {
+    transform: translateX(-150px);
+    opacity: 0;
+  }
+
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@keyframes masukKiri {
+  from {
+    transform: translateX(350px);
+    opacity: 0;
+  }
+
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@keyframes masukIntroduce {
+  from {
+    transform: translateX(350px);
+    opacity: 0;
+  }
+
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+/* ==========================
+   TABLET
+========================== */
+
+@media (max-width: 768px) {
+  .img-introduce {
+    flex-direction: column;
+    text-align: center;
+    gap: 25px;
+    margin: 20px;
+    margin-top: 60px;
+  }
+
+  .img-introduce img {
+    width: 280px;
+    height: auto;
+  }
+
+  .img-introduce h1 {
+    font-size: 32px;
+  }
+
+  .img-introduce p {
+    font-size: 16px;
+    max-width: 100%;
+    text-align: justify;
+    line-height: 1.8;
+  }
+}
+
+/* ==========================
+   MOBILE
+========================== */
+
+@media (max-width: 480px) {
+  .img-introduce {
+    gap: 20px;
+    margin: 15px;
+    margin-top: 40px;
+  }
+
+  .img-introduce img {
+    width: 220px;
+    height: auto;
+  }
+
+  .img-introduce h1 {
+    font-size: 24px;
+    text-align: center;
+  }
+
+  .img-introduce p {
+    font-size: 14px;
+    line-height: 1.7;
+    text-align: justify;
+  }
+
+  .sapa {
+    text-align: center;
+    margin-bottom: 0 px;
+  }
+}
