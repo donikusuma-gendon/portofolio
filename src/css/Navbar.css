@@ -66,16 +66,47 @@
     align-items: center;
     position: relative;
     padding: 15px;
+    background-color: #070913; /* Tambahan warna background navbar jika diperlukan */
   }
 
   .navbar-logo {
     font-size: 15px;
     display: block;
+    color: #fff;
   }
 
+  /* Struktur dasar tombol hamburger */
   .hamburger {
     display: block;
     cursor: pointer;
+    z-index: 1000; /* Agar tombol selalu berada di atas menu */
+  }
+
+  /* Desain 3 garis di dalam hamburger */
+  .hamburger span {
+    display: block;
+    width: 25px;
+    height: 3px;
+    background-color: #fff; /* Warna garis */
+    margin: 5px auto;
+    transition: all 0.3s ease-in-out; /* Efek animasi halus */
+  }
+
+  /* ANIMASI BERUBAH MENJADI X */
+  
+  /* Garis ke-1 (Atas): Turun dan berputar 45 derajat */
+  .hamburger.open span:nth-child(1) {
+    transform: translateY(8px) rotate(45deg);
+  }
+
+  /* Garis ke-2 (Tengah): Menghilang (transparan) */
+  .hamburger.open span:nth-child(2) {
+    opacity: 0;
+  }
+
+  /* Garis ke-3 (Bawah): Naik dan berputar -45 derajat */
+  .hamburger.open span:nth-child(3) {
+    transform: translateY(-8px) rotate(-45deg);
   }
 
   .ul-navbar {
@@ -94,5 +125,12 @@
     background: #1b1b1b;
     gap: 15px;
     z-index: 999;
+  }
+
+  /* Style tambahan untuk link di mobile agar rapi */
+  .li-navbar a {
+    color: #fff;
+    text-decoration: none;
+    display: block;
   }
 }

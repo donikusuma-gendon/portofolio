@@ -8,7 +8,7 @@ function Pekerjaan() {
         <img className="foto-content" src={ima} alt="" />
 
         <div className="text-content">
-          <h1>Graphic Designer Freelance - Ima Media</h1>
+          <h1>Graphic Designer - Ima Media</h1>
           <p>
             Bertanggung jawab dalam pembuatan desain grafis untuk kebutuhan
             promosi dan media digital, termasuk konten media sosial, poster,

@@ -6,13 +6,13 @@ function Navbar() {
 
   return (
     <div className="navbar">
-
       <div className="navbar-logo">
         Portofolio Doni Kusuma
       </div>
 
+      {/* Tombol Hamburger dengan logika class dinamis */}
       <div
-        className="hamburger"
+        className={`hamburger ${menuOpen ? "open" : ""}`}
         onClick={() => setMenuOpen(!menuOpen)}
       >
         <span></span>
@@ -45,7 +45,6 @@ function Navbar() {
           <a href="#Contact">Contact</a>
         </li>
       </ul>
-
     </div>
   );
 }
