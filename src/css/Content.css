@@ -15,6 +15,7 @@ h1 {
 
 /* IMAGE */
 .foto-content {
+  margin-top: 50px;
   background-color: white;
   width: 200px;
   height: 200px;
@@ -47,8 +48,8 @@ h1 {
 
 /* BUTTON CONTAINER */
 .button-content {
-  margin: 200px;
-  margin-top: 100px;
+  margin: 20px;
+  margin-top: 10px;
 }
 
 /* MENU BUTTON */
