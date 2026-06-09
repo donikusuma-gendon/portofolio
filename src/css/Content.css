@@ -15,7 +15,11 @@ h1 {
 
 /* IMAGE */
 .foto-content {
+<<<<<<< HEAD
   margin-top: 20px;
+=======
+  margin-top: 50px;
+>>>>>>> 17cfd70b08ce65165a2cd4328c4c25f410cee961
   background-color: white;
   width: 200px;
   height: 200px;
@@ -48,8 +52,13 @@ h1 {
 
 /* BUTTON CONTAINER */
 .button-content {
+<<<<<<< HEAD
   margin: 200px;
   margin-top: 100px;
+=======
+  margin: 20px;
+  margin-top: 10px;
+>>>>>>> 17cfd70b08ce65165a2cd4328c4c25f410cee961
 }
 
 /* MENU BUTTON */

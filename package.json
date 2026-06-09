@@ -1,5 +1,9 @@
 {
+<<<<<<< HEAD
   "name": "portoku",
+=======
+  "name": "donikusuma-portoku",
+>>>>>>> 17cfd70b08ce65165a2cd4328c4c25f410cee961
   "version": "0.1.0",
   "private": true,
   "dependencies": {
